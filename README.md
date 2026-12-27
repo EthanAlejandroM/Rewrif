@@ -1,4 +1,9 @@
-# Rewrif
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/diseno/logo-oscuro.svg">
+    <img src="docs/diseno/logo.svg" alt="Rewrif" width="320">
+  </picture>
+</h1>
 
 Aplicación web que reformatea documentos Word y PDF a normas **APA 7.ª edición**.
 
@@ -69,3 +74,6 @@ Rewrif es software libre: puedes redistribuirlo y modificarlo bajo los términos
 Si ofreces una versión de Rewrif (modificada o no) como servicio a través de una red,
 debes poner su código fuente completo a disposición de sus usuarios bajo la misma licencia.
 Los motivos de esta elección están en el [ADR-003](docs/adr/0003-licencia-agpl-y-modelo-freemium.md).
+
+Si usas este proyecto, debes conservar la autoría. El nombre y el logo no están incluidos en
+la licencia. Los detalles están en [NOTICE.md](NOTICE.md).
