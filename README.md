@@ -53,7 +53,6 @@ Las razones de cada decisión están en [`docs/adr/`](docs/adr/).
 | S6 | Despliegue y endurecimiento de seguridad → v1.0.0 |
 | S7 | Optimización con Rust (opcional) |
 | Fase 2 | Corrección del contenido de las referencias |
-| Fase 3 | Monetización: cuentas de usuario y planes de pago (modelo freemium) |
 
 ## Forma de trabajo
 
@@ -71,9 +70,9 @@ Copyright (C) 2026 Ethan Alejandro
 Rewrif es software libre: puedes redistribuirlo y modificarlo bajo los términos de la
 [GNU Affero General Public License v3.0](LICENSE) publicada por la Free Software Foundation.
 
-Si ofreces una versión de Rewrif (modificada o no) como servicio a través de una red,
-debes poner su código fuente completo a disposición de sus usuarios bajo la misma licencia.
-Los motivos de esta elección están en el [ADR-003](docs/adr/0003-licencia-agpl-y-modelo-freemium.md).
+Si modificas Rewrif y lo ofreces como servicio a través de una red, debes poner el código
+fuente completo de tu versión a disposición de sus usuarios bajo la misma licencia.
+Los motivos de esta elección están en el [ADR-003](docs/adr/0003-licencia-agpl.md).
 
 Si usas este proyecto, debes conservar la autoría. El nombre y el logo no están incluidos en
 la licencia. Los detalles están en [NOTICE.md](NOTICE.md).
